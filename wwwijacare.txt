@@ -30,7 +30,7 @@
 <meta name="robots" content="index, follow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no">
-<title>SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</title>
+<title>SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</title>
 <meta content='SIBAYAKTOTO hadir sebagai situs togel toto 4D resmi bandar taruhan online terpercaya dengan pasaran lengkap, update result real-time, dan hadiah togel terbesar se-Indonesia.' name='description'>
 <link rel="stylesheet" type="text/css" media="all and (min-width: 1px)" href="https://www.mothercare.co.id/static/version1741963345/_cache/merged/b2bfec61d909c3765479549b8b44c102.min.css">
 <link rel="stylesheet" type="text/css" media="all" href="https://www.mothercare.co.id/static/version1741963345/_cache/merged/56b5914bf926abed304351798d035de2.min.css">
@@ -43,15 +43,15 @@
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-demi-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
-<link rel="amphtml" href="https://sibayak-toto.online/ijacare/" />
-<link rel="alternate" href="https://sibayak-toto.online/ijacare/"> 
-<link rel="alternate" href="https://sibayak-toto.online/ijacare/" hreflang="id">
-<link rel="alternate" href="https://sibayak-toto.online/ijacare/" hreflang="en">
-<link rel="alternate" href="https://sibayak-toto.online/ijacare/" hreflang="en">
-<link rel="alternate" href="https://sibayak-toto.online/ijacare/" hreflang="x-default">
-<link rel="alternate" hreflang="id-ID" href="https://sibayak-toto.online/ijacare/" />
-<link rel="alternate" hreflang="en-US" href="https://sibayak-toto.online/ijacare/" />
-<link rel="alternate" hreflang="en-SG" href="https://sibayak-toto.online/ijacare/" />
+<link rel="amphtml" href="https://toto-ijacare.pages.dev/" />
+<link rel="alternate" href="https://www.ijacare.in/"> 
+<link rel="alternate" href="https://www.ijacare.in/" hreflang="id">
+<link rel="alternate" href="https://www.ijacare.in/" hreflang="en">
+<link rel="alternate" href="https://www.ijacare.in/" hreflang="en">
+<link rel="alternate" href="https://www.ijacare.in/" hreflang="x-default">
+<link rel="alternate" hreflang="id-ID" href="https://www.ijacare.in/" />
+<link rel="alternate" hreflang="en-US" href="https://www.ijacare.in/" />
+<link rel="alternate" hreflang="en-SG" href="https://www.ijacare.in/" />
 <link rel="icon" type="image/x-icon" href="https://sby.p-balap.info/img/sibayaktotoicon.webp">
 <link rel="shortcut icon" type="image/x-icon" href="https://sby.p-balap.info/img/sibayaktotoicon.webp">
 <link rel="canonical" href="https://www.ijacare.in/"> 
@@ -179,7 +179,7 @@ console.log(
 <link rel="stylesheet" type="text/css" media="print" onload="media='all'" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/css/deferred-default.min.css">
 
 <meta property="og:type" content="product">
-<meta property="og:title" content="SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya">
+<meta property="og:title" content="SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya">
 <meta property="og:image" content="https://www.mothercare.co.id/media/catalog/prwoduct/1/1/119669web1_1.jpg?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=f270&amp;width=270&amp;canvas=270:270">
 <meta property="og:description" content="SIBAYAKTOTO hadir sebagai situs togel toto 4D resmi bandar taruhan online terpercaya dengan pasaran lengkap, update result real-time, dan hadiah togel terbesar se-Indonesia.">
 <meta property="og:url" content="https://www.ijacare.in/">
@@ -436,7 +436,7 @@ var googleMapsConfig = {
   <div class="header_panel_info">
     <ul>
       <li class="download-app-link">
-        <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/">
+        <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/">
           <img width="14" height="14" alt="download icon" loading="lazy" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/app.png">
           download apps
         </a>
@@ -446,12 +446,12 @@ var googleMapsConfig = {
               <div class="app-content">
                 download app  from:
                 <div class="view code app_store">
-                    <a class="sh-store-link" href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="app store" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/apple-en.png">
                     </a>
                 </div>
                 <div class="view code play_store">
-                    <a class="sh-store-link" data-test="google-play-link" href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" target="_blank" ng-click="callAction($event, 'appStore')">
+                    <a class="sh-store-link" data-test="google-play-link" href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" target="_blank" ng-click="callAction($event, 'appStore')">
                         <img loading="lazy" width="200" height="60" alt="google play" class="sh-store-link__image" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/google-en.png">
                     </a>
                 </div>
@@ -462,7 +462,7 @@ var googleMapsConfig = {
       </li>
 
       <li>
-        <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/">
+        <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/">
           <img loading="lazy" width="22" height="22" alt="gift registry icon" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/gift_white.svg">
           gift registry        </a>
       </li>
@@ -563,9 +563,9 @@ color:#000;
   </div>
   <div class="header_panel_info">
     <ul>
-      <li><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://sby.p-balap.info/img/sibayaktotoicon.webp">LOGIN</a></li>
-      <li><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://sby.p-balap.info/img/sibayaktotoicon.webp">DAFTAR</a></li>
-      <li><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
+      <li><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/"><img loading="lazy" width="22" height="22" alt="store finder icon" src="https://sby.p-balap.info/img/sibayaktotoicon.webp">LOGIN</a></li>
+      <li><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/"><img loading="lazy" width="22" height="22" alt="Kanmo Circle logo" src="https://sby.p-balap.info/img/sibayaktotoicon.webp">DAFTAR</a></li>
+      <li><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" target="_blank"><img loading="lazy" width="22" height="22" alt="Whatsapp logo" src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/images/Whatsapp_Logo.svg"> Contact Us</a></li>
     </ul>
   </div>
 </div>
@@ -1729,7 +1729,7 @@ font-size:12px;
         <div class="account-label">
             <a href="/customer/account" class="account-link">Akun Saya</a>
         </div>
-        <button><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/">Masuk</a></button>
+        <button><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/">Masuk</a></button>
     </div>
 
 </div></div><div class="kanmo-custom-search-mc">
@@ -1855,7 +1855,7 @@ font-size:12px;
             <div class="dropdown switcher-dropdown" data-target="dropdown">
             <ul class="header links">
             <li class="link authorization-link loginRevamp" data-label="Atau">
-            <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/">
+            <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/">
                 Masuk / buat akun            </a>
         </li>
 
@@ -2029,7 +2029,7 @@ font-size:12px;
     
 <div class="product-info"><div class="page-title-wrapper product">
     <h1 class="page-title">
-        <span class="base" data-ui-id="page-title-wrapper" itemprop="name">SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</span>    </h1>
+        <span class="base" data-ui-id="page-title-wrapper" itemprop="name">SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</span>    </h1>
     </div>
 <div class="product-info-price"><div class="price-box price-final_price" data-role="priceBox" data-product-id="600193" data-price-box="product-id-600193">
 
@@ -2147,7 +2147,7 @@ font-size:12px;
      {
        "@type": "ListItem",
        "position": 8,
-       "name": "SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya",
+       "name": "SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya",
        "item": "https://www.ijacare.in/"
      }
    ]
@@ -2158,7 +2158,7 @@ font-size:12px;
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya",
+  "name": "SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya",
   "description": "SIBAYAKTOTO hadir sebagai situs togel toto 4D resmi bandar taruhan online terpercaya dengan pasaran lengkap, update result real-time, dan hadiah togel terbesar se-Indonesia.",
   "keywords": "SIBAYAKTOTO, toto 4d, situs togel, togel toto, togel hongkong, togel singapore, toto togel, situs 4d, togel 4d",
   "url": "https://www.ijacare.in/"
@@ -2172,7 +2172,7 @@ font-size:12px;
     </div>
 
 </div></div><div class="kc-cashback check">
-   <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" class="kc-points-lable">
+   <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" class="kc-points-lable">
       <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" class="kcpoints-img" width="30px">
        <span>Earn <span class="price">1.000.000</span> - <span class="price">5.000.000</span> Bonus</span>
    </a>
@@ -2196,7 +2196,7 @@ font-size:12px;
 <div class="product attribute overview">
 <article class="content-article">
 
-    <h1>SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</h1>
+    <h1>SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</h1>
     
     <p class="isSelectedEnd" style="text-align: justify;"><a href="https://www.ijacare.in/">SIBAYAKTOTO</a> hadir sebagai situs togel toto 4D resmi bandar taruhan online terpercaya dengan pasaran lengkap, update result real-time, dan hadiah togel terbesar se-Indonesia.</p>
 <div style="display:none" data-nosnippet="true">
@@ -2257,10 +2257,10 @@ font-size:12px;
                     </div>
                 </div>
                         <div class="actions">
-                <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
+                <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/"><button type="button" title="add to cart" class="action primary tocart" id="product-addtocart-button" style="background-color: #000001;">
                     <span>LOGIN</span></button></a>
                 
-                    <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
+                    <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" class="action towishlist"  data-action="add-to-wishlist"><span>DAFTAR</span></a>
 <script type="text/x-magento-init">
     {
         "body": {
@@ -2627,7 +2627,7 @@ a.sizechart-link{
     {
         "*": {
                 "Magento_Catalog/js/product/view/provider": {
-                    "data": {"items":{"600193":{"add_to_cart_button":{"post_data":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/checkout\\\/cart\\\/add\\\/uenc\\\/%25uenc%25\\\/product\\\/600193\\\/\",\"data\":{\"product\":\"600193\",\"uenc\":\"%uenc%\"}}","url":"https:\/\/www.mothercare.co.id\/checkout\/cart\/add\/uenc\/%25uenc%25\/product\/600193\/","required_options":true},"add_to_compare_button":{"post_data":null,"url":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/catalog\\\/product_compare\\\/add\\\/\",\"data\":{\"product\":\"600193\",\"uenc\":\"aHR0cHM6Ly93d3cubW90aGVyY2FyZS5jby5pZC9ub3JkaWMtbmF0dXJhbHMtYmFieS1zLWRoYS01MjEzMDEyNS1jbm8wMS5odG1s\"}}","required_options":null},"price_info":{"final_price":35000,"max_price":35000,"max_regular_price":35000,"minimal_regular_price":35000,"special_price":null,"minimal_price":35000,"regular_price":35000,"formatted_prices":{"final_price":"<span class=\"price\">Rp 5.000<\/span>","max_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_price":"<span class=\"price\">Rp 5.000<\/span>","max_regular_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_regular_price":null,"special_price":null,"regular_price":"<span class=\"price\">Rp 5.000<\/span>"},"extension_attributes":{"msrp":{"msrp_price":"<span class=\"price\">Rp 0<\/span>","is_applicable":"","is_shown_price_on_gesture":"1","msrp_message":"","explanation_message":"Our price is lower than the manufacturer&#039;s &quot;minimum advertised price.&quot; As a result, we cannot show you the price in catalog or the product page. <br><br> You have no obligation to purchase the product once you know the price. You can simply remove the item from your cart."},"tax_adjustments":{"final_price":35000,"max_price":35000,"max_regular_price":35000,"minimal_regular_price":35000,"special_price":35000,"minimal_price":35000,"regular_price":35000,"formatted_prices":{"final_price":"<span class=\"price\">Rp 5.000<\/span>","max_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_price":"<span class=\"price\">Rp 5.000<\/span>","max_regular_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_regular_price":null,"special_price":"<span class=\"price\">Rp 5.000<\/span>","regular_price":"<span class=\"price\">Rp 5.000<\/span>"}},"weee_attributes":[],"weee_adjustment":"<span class=\"price\">Rp 5.000<\/span>"}},"images":[{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=325&height=325&canvas=325,325&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_grid_content_widget","height":325,"width":325,"label":"Nordic Natural Baby's DHA","resized_width":325,"resized_height":325},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=270&height=270&canvas=270,270&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_list_content_widget","height":270,"width":270,"label":"Nordic Natural Baby's DHA","resized_width":270,"resized_height":270},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=156&height=156&canvas=156,156&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_images_names_widget","height":156,"width":156,"label":"Nordic Natural Baby's DHA","resized_width":156,"resized_height":156},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=325&height=325&canvas=325,325&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_grid_content_widget","height":325,"width":325,"label":"Nordic Natural Baby's DHA","resized_width":325,"resized_height":325},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=270&height=207&canvas=270,207&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_list_content_widget","height":207,"width":270,"label":"Nordic Natural Baby's DHA","resized_width":270,"resized_height":207},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=156&height=156&canvas=156,156&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_images_names_widget","height":156,"width":156,"label":"Nordic Natural Baby's DHA","resized_width":156,"resized_height":156}],"url":"https:\/\/www.mothercare.co.id\/nordic-naturals-baby-s-dha-52135545-AYO01.html","id":600193,"name":"SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya","type":"configurable","is_salable":"1","store_id":15,"currency_code":"IDR","extension_attributes":{"wishlist_button":{"post_data":null,"url":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/wishlist\\\/index\\\/add\\\/\",\"data\":{\"product\":600193,\"uenc\":\"aHR0cHM6Ly93d3cubW90aGVyY2FyZS5jby5pZC9ub3JkaWMtbmF0dXJhbHMtYmFieS1zLWRoYS01MjEzMDEyNS1jbm8wMS5odG1s\"}}","required_options":null},"review_html":"    <div class=\"product-reviews-summary short empty\">\n        <div class=\"reviews-actions\">\n            \n        <\/div>\n    <\/div>\n"},"is_available":true}},"store":"15","currency":"IDR","productCurrentScope":"website"}            }
+                    "data": {"items":{"600193":{"add_to_cart_button":{"post_data":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/checkout\\\/cart\\\/add\\\/uenc\\\/%25uenc%25\\\/product\\\/600193\\\/\",\"data\":{\"product\":\"600193\",\"uenc\":\"%uenc%\"}}","url":"https:\/\/www.mothercare.co.id\/checkout\/cart\/add\/uenc\/%25uenc%25\/product\/600193\/","required_options":true},"add_to_compare_button":{"post_data":null,"url":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/catalog\\\/product_compare\\\/add\\\/\",\"data\":{\"product\":\"600193\",\"uenc\":\"aHR0cHM6Ly93d3cubW90aGVyY2FyZS5jby5pZC9ub3JkaWMtbmF0dXJhbHMtYmFieS1zLWRoYS01MjEzMDEyNS1jbm8wMS5odG1s\"}}","required_options":null},"price_info":{"final_price":35000,"max_price":35000,"max_regular_price":35000,"minimal_regular_price":35000,"special_price":null,"minimal_price":35000,"regular_price":35000,"formatted_prices":{"final_price":"<span class=\"price\">Rp 5.000<\/span>","max_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_price":"<span class=\"price\">Rp 5.000<\/span>","max_regular_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_regular_price":null,"special_price":null,"regular_price":"<span class=\"price\">Rp 5.000<\/span>"},"extension_attributes":{"msrp":{"msrp_price":"<span class=\"price\">Rp 0<\/span>","is_applicable":"","is_shown_price_on_gesture":"1","msrp_message":"","explanation_message":"Our price is lower than the manufacturer&#039;s &quot;minimum advertised price.&quot; As a result, we cannot show you the price in catalog or the product page. <br><br> You have no obligation to purchase the product once you know the price. You can simply remove the item from your cart."},"tax_adjustments":{"final_price":35000,"max_price":35000,"max_regular_price":35000,"minimal_regular_price":35000,"special_price":35000,"minimal_price":35000,"regular_price":35000,"formatted_prices":{"final_price":"<span class=\"price\">Rp 5.000<\/span>","max_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_price":"<span class=\"price\">Rp 5.000<\/span>","max_regular_price":"<span class=\"price\">Rp 5.000<\/span>","minimal_regular_price":null,"special_price":"<span class=\"price\">Rp 5.000<\/span>","regular_price":"<span class=\"price\">Rp 5.000<\/span>"}},"weee_attributes":[],"weee_adjustment":"<span class=\"price\">Rp 5.000<\/span>"}},"images":[{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=325&height=325&canvas=325,325&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_grid_content_widget","height":325,"width":325,"label":"Nordic Natural Baby's DHA","resized_width":325,"resized_height":325},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=270&height=270&canvas=270,270&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_list_content_widget","height":270,"width":270,"label":"Nordic Natural Baby's DHA","resized_width":270,"resized_height":270},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=156&height=156&canvas=156,156&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_viewed_products_images_names_widget","height":156,"width":156,"label":"Nordic Natural Baby's DHA","resized_width":156,"resized_height":156},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=325&height=325&canvas=325,325&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_grid_content_widget","height":325,"width":325,"label":"Nordic Natural Baby's DHA","resized_width":325,"resized_height":325},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=270&height=207&canvas=270,207&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_list_content_widget","height":207,"width":270,"label":"Nordic Natural Baby's DHA","resized_width":270,"resized_height":207},{"url":"https:\/\/www.mothercare.co.id\/media\/catalog\/product\/1\/1\/119669web1_1.jpg?width=156&height=156&canvas=156,156&optimize=low&bg-color=255,255,255&fit=bounds","code":"recently_compared_products_images_names_widget","height":156,"width":156,"label":"Nordic Natural Baby's DHA","resized_width":156,"resized_height":156}],"url":"https:\/\/www.mothercare.co.id\/nordic-naturals-baby-s-dha-52135545-AYO01.html","id":600193,"name":"SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya","type":"configurable","is_salable":"1","store_id":15,"currency_code":"IDR","extension_attributes":{"wishlist_button":{"post_data":null,"url":"{\"action\":\"https:\\\/\\\/www.mothercare.co.id\\\/wishlist\\\/index\\\/add\\\/\",\"data\":{\"product\":600193,\"uenc\":\"aHR0cHM6Ly93d3cubW90aGVyY2FyZS5jby5pZC9ub3JkaWMtbmF0dXJhbHMtYmFieS1zLWRoYS01MjEzMDEyNS1jbm8wMS5odG1s\"}}","required_options":null},"review_html":"    <div class=\"product-reviews-summary short empty\">\n        <div class=\"reviews-actions\">\n            \n        <\/div>\n    <\/div>\n"},"is_available":true}},"store":"15","currency":"IDR","productCurrentScope":"website"}            }
         }
     }
 </script>
@@ -2680,7 +2680,7 @@ a.sizechart-link{
 
     <!--suppress ES6ConvertVarToLetConst -->
     <script type="text/javascript" id="klevu_page_meta">
-        var klevu_page_meta = {"platform":"magento2","pageType":"pdp","itemName":"SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya","itemUrl":"https:\/\/www.mothercare.co.id\/nordic-naturals-baby-s-dha-52135545-AYO01.html","itemId":"600193-598663","itemGroupId":"600193"};
+        var klevu_page_meta = {"platform":"magento2","pageType":"pdp","itemName":"SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya","itemUrl":"https:\/\/www.mothercare.co.id\/nordic-naturals-baby-s-dha-52135545-AYO01.html","itemId":"600193-598663","itemGroupId":"600193"};
     </script>
 <div class="sharing-buttons mobile-sharing-button">
     <label>Share product:</label>
@@ -6024,8 +6024,8 @@ require(['jquery','Magento_Customer/js/customer-data'],
 .footer-mobile {display:block;}
 }
 </style>
-</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/"><img width="200" height="60" loading="lazy" src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="download app apple store">
-</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
+</div></div><div class="pagebuilder-column download-ourapps-column-mc" data-content-type="column" data-appearance="full-height" data-background-images="{}" data-element="main" data-pb-style="IQTQM3Q"><h4 class="heading-download-apps-kanmo-mc" data-content-type="heading" data-appearance="default" data-element="main">Login Otomatis Klik Gambar Dibawah</h4><div class="footer-apple-store-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/"><img width="200" height="60" loading="lazy" src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="download app apple store">
+</a></div><div class="footer-google-play-img" data-content-type="html" data-appearance="default" data-element="main" data-decoded="true"><a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/"><img width="200" height="60" loading="lazy" src="https://www.mothercare.co.id/media/wysiwyg/google-en.png" alt="download app google play"></a>
 
 <style>
 @media (min-width:768px){
@@ -6101,7 +6101,7 @@ margin:0 26px 35px;
 
 <div id="giftreg-message-pdp" style="display: none;">
 
-          <a href="https://sibayak-toto.online/ijacare/">  <link rel="alternate" href="https://sibayak-toto.online/ijacare/" class="notlogingift">
+          <a href="https://www.ijacare.in/">  <link rel="alternate" href="https://www.ijacare.in/" class="notlogingift">
         <img src="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/Kanmo_CustomerDetail/images/gift.png" alt="">
         DAFTAR
       </a>
@@ -6315,15 +6315,15 @@ body{
 
 <!-- Fixed Footer Container -->
 <div class="fixed-footer">
-  <a href="https://sibayak-toto.online/ijacare/" class="footer-btn btn-chat">
+  <a href="https://www.ijacare.in/" class="footer-btn btn-chat">
     <span class="icon"><img src="🗣" alt="">🗣</span>
     <span>Live Chat</span>
   </a>
-  <a href="https://sibayak-toto.online/ijacare/" class="footer-btn btn-register animate-pulse">
+  <a href="https://www.ijacare.in/" class="footer-btn btn-register animate-pulse">
     <span class="icon">🗣</span>
     <span>DAFTAR</span>
   </a>
-  <a href="https://sibayak-toto.online/ijacare/" class="footer-btn btn-login">
+  <a href="https://www.ijacare.in/" class="footer-btn btn-login">
     <span class="icon"><img src="🗣" alt="">🗣</span>
     <span>LOGIN</span>
   </a>
@@ -7133,14 +7133,14 @@ body > *:not(.storm-background){
 <div id="popupOverlay">
     <div id="popupBox">
         <span id="popupClose">✖</span>
-        <h3>SIBAYAK TOTO 4D : Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</h3>
+        <h3>SIBAYAK TOTO 4D | Akses SIBAYAKTOTO Resmi Situs Togel Toto Bandar Taruhan Online Terpercaya</h3>
         <!-- IMAGE -->
         <img src="https://cdn.phototourl.com/member/2026-10-10-54c3e862-114b-49c9-b5a9-4bb4bcc6eb57.webp" class="popupImg" alt="Promo SIBAYAKTOTO">
         <p>DAFTAR & AKSES SITUS RESMI!</p>
         <!-- BUTTON -->
         <div class="popupBtnWrap">
-            <a href="https://sibayak-toto.online/ijacare/" class="popupBtn btnLogin">LOGIN</a>
-            <a href="https://sibayak-toto.online/ijacare/" class="popupBtn btnDaftar">DAFTAR</a>
+            <a href="https://www.ijacare.in/" class="popupBtn btnLogin">LOGIN</a>
+            <a href="https://www.ijacare.in/" class="popupBtn btnDaftar">DAFTAR</a>
         </div>
     
 
