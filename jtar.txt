@@ -40,16 +40,16 @@
     <link rel="preload"
         href="https://public-assets.envato-static.com/assets/generated_sprites/common-5af54247f3a645893af51456ee4c483f6530608e9c15ca4a8ac5a6e994d9a340.png"
         as="image">
-    <title>SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</title>
+    <title>SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</title>
     <meta name="description"
         content="SIBAYAKTOTO merupakan situs resmi slot777 maxwin dengan link slot gacor 777 gampang menang buat para pemain yang mencari hoki hari ini.">
     <link rel="canonical" href="https://jtar.org/">
-    <link rel="amphtml" href="https://sibayaktoto.store/jtar/" />
-    <link rel="alternate" hreflang="id-id" href="https://sibayaktoto.store/jtar/" />
-    <link rel="alternate" href="https://sibayaktoto.store/jtar/" />
-    <link rel="alternate" hreflang="id" href="https://sibayaktoto.store/jtar/" />
-    <link rel="alternate" hreflang="en" href="https://sibayaktoto.store/jtar/" />
-    <link rel="alternate" hreflang="x-default" href="https://sibayaktoto.store/jtar/" />
+    <link rel="amphtml" href="https://platform-jtar.pages.dev/" />
+    <link rel="alternate" hreflang="id-id" href="https://jtar.org/" />
+    <link rel="alternate" href="https://jtar.org/" />
+    <link rel="alternate" hreflang="id" href="https://jtar.org/" />
+    <link rel="alternate" hreflang="en" href="https://jtar.org/" />
+    <link rel="alternate" hreflang="x-default" href="https://jtar.org/" />
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <link rel="icon" type="image/x-icon"
         href="https://sby.p-balap.info/img/sibayaktotoicon.webp">
@@ -81,7 +81,7 @@
 {
   "@context": "https://schema.org",
   "@type": "Product",
-  "name": "SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini",
+  "name": "SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini",
   "image": "https://sby.p-balap.info/img/sibayaktotologo.webp",
   "description": "SIBAYAKTOTO merupakan situs resmi slot777 maxwin dengan link slot gacor 777 gampang menang buat para pemain yang mencari hoki hari ini.",
   "brand": {
@@ -207,31 +207,31 @@
     </script>
     <meta name="bingbot" content="nocache">
     <!-- Open Graph -->
-    <meta property="og:title" content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini">
+    <meta property="og:title" content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini">
     <meta property="og:description"
         content="SIBAYAKTOTO merupakan situs resmi slot777 maxwin dengan link slot gacor 777 gampang menang buat para pemain yang mencari hoki hari ini.">
     <meta property="og:image"
         content="https://cdn.phototourl.com/member/2026-10-10-13806076-632f-487d-aa50-02c62e265536.webp" />
     <meta property="og:image:alt"
-        content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
+        content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
     <meta property="og:url" content="https://jtar.org/">
     <meta property="og:type" content="website">
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
+    <meta name="twitter:title" content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
     <meta name="twitter:description"
         content="SIBAYAKTOTO merupakan situs resmi slot777 maxwin dengan link slot gacor 777 gampang menang buat para pemain yang mencari hoki hari ini." />
     <meta name="twitter:image"
         content="https://cdn.phototourl.com/member/2026-10-10-13806076-632f-487d-aa50-02c62e265536.webp" />
     <meta name="twitter:image:alt"
-        content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
-    <meta property="og:title" content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini">
+        content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
+    <meta property="og:title" content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jtar.org/">
     <meta property="og:image"
         content="https://cdn.phototourl.com/member/2026-10-10-13806076-632f-487d-aa50-02c62e265536.webp" />
     <meta property="og:image:alt"
-        content="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
+        content="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini" />
     <meta property="og:description"
         content="SIBAYAKTOTO merupakan situs resmi slot777 maxwin dengan link slot gacor 777 gampang menang buat para pemain yang mencari hoki hari ini.">
     <meta property="og:site_name" content="ThemeForest">
@@ -1590,11 +1590,11 @@
                         <i class="e-icon -icon-cart"></i>
                     </div>
                 </a>
-                <a class="off-canvas-right__link" href="https://sibayaktoto.store/jtar/">
+                <a class="off-canvas-right__link" href="https://jtar.org/">
                     Create an Envato Account
                     <i class="e-icon -icon-envato"></i>
                 </a>
-                <a class="off-canvas-right__link" href="https://sibayaktoto.store/jtar/">
+                <a class="off-canvas-right__link" href="https://jtar.org/">
                     Sign In
                     <i class="e-icon -icon-login"></i>
                 </a>
@@ -1684,7 +1684,7 @@
                                 <li data-view="globalHeaderMenuDropdownHandler"
                                     class="global-header-menu__list-item--with-dropdown">
                                     <a data-lazy-load-trigger="mouseover" class="global-header-menu__link"
-                                        href="https://sibayaktoto.store/jtar/">
+                                        href="https://jtar.org/">
                                         <svg width="16px" height="16px" viewBox="0 0 16 16"
                                             class="global-header-menu__icon" xmlns="http://www.w3.org/2000/svg"
                                             aria-labelledby="title" role="img">
@@ -1722,7 +1722,7 @@
 
                                 <li class="global-header-menu__list-item -background-light -border-radius">
                                     <a class="global-header-menu__link h-pl1" data-view="modalAjax"
-                                        href="https://sibayaktoto.store/jtar/">
+                                        href="https://jtar.org/">
                                         <span id="spec-user-username" class="global-header-menu__link-text">
                                             MASUK
                                         </span>
@@ -1964,16 +1964,16 @@
                 <div class="item-header" data-view="itemHeader" bis_skin_checked="1">
                     <div class="item-header__top" bis_skin_checked="1">
                         <div class="item-header__title" bis_skin_checked="1">
-                            <h1 class="t-heading -color-inherit -size-l h-m0 is-hidden-phone">SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</h1>
+                            <h1 class="t-heading -color-inherit -size-l h-m0 is-hidden-phone">SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</h1>
 
                             <h1 class="t-heading -color-inherit -size-xs h-m0 is-hidden-tablet-and-above">
-                                SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini
+                                SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini
                             </h1>
                         </div>
 
                         <div class="item-header__normal is-hidden-desktop" bis_skin_checked="1">
                             <a class="js-item-header__cart-button e-btn--3d -color-dark -size-m" rel="nofollow"
-                                title="Add to Cart" data-view="modalAjax" href="https://sibayaktoto.store/jtar/">
+                                title="Add to Cart" data-view="modalAjax" href="https://jtar.org/">
                                 <span class="item-header__cart-button-icon">
                                     <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp"
                                         alt="SIBAYAKTOTO" width="24" height="24" style="margin-right: 8px;">
@@ -2405,7 +2405,7 @@
                         "items": [{
                             "affiliation": "themeforest",
                             "item_id": 8988002,
-                            "item_name": "SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini",
+                            "item_name": "SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini",
                             "item_brand": "tokopress",
                             "item_category": "wordpress",
                             "item_category2": "ecommerce",
@@ -2445,11 +2445,11 @@
                                 </span>
                     </div>
                     <div class="button-login-daftar">
-                        <a class="login" href="https://sibayaktoto.store/jtar/" rel="nofollow noreferrer"
+                        <a class="login" href="https://jtar.org/" rel="nofollow noreferrer"
                             style="color: rgb(255, 255, 255);">
                             LOGIN
                         </a>
-                        <a class="register" href="https://sibayaktoto.store/jtar/" rel="nofollow noreferrer"
+                        <a class="register" href="https://jtar.org/" rel="nofollow noreferrer"
                             style="color: rgb(255, 255, 255);">
                             DAFTAR
                         </a>
@@ -2464,15 +2464,15 @@
 
 
 
-                            <a target="_blank" href="https://sibayaktoto.store/jtar/"
+                            <a target="_blank" href="https://jtar.org/"
                                 rel="noopener noreferrer"><img
                                     src="https://cdn.phototourl.com/member/2026-10-10-13806076-632f-487d-aa50-02c62e265536.webp"
-                                    alt="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini"
+                                    alt="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini"
                                     width="575" height="575"
                                     srcset="https://cdn.phototourl.com/member/2026-10-10-13806076-632f-487d-aa50-02c62e265536.webp"
                                     sizes="(min-width: 1024px) 590px, (min-width: 1px) 100vw, 600px"></a>
                             <div class="js- item-preview-image__gallery"
-                                data-title="SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini - WooCommerce eCommerce Screenshots Gallery"
+                                data-title="SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini - WooCommerce eCommerce Screenshots Gallery"
                                 data-url="marketica-marketplace-wordpress-theme/screenshots/modal/8988002"
                                 bis_skin_checked="1">
                                 <a class="is-hidden"
@@ -2540,10 +2540,10 @@
                             <div class="item-preview__actions" bis_skin_checked="1">
                                 <div id="fullscreen" class="item-preview__preview-buttons" bis_skin_checked="1">
 
-                                    <a href="https://sibayaktoto.store/jtar/" role="button"
+                                    <a href="https://jtar.org/" role="button"
                                         class="btn-icon live-preview" target="_blank" rel="noopener nofollow">LOGIN</a>
 
-                                    <a data-view="screenshotGallery" href="https://sibayaktoto.store/jtar/"
+                                    <a data-view="screenshotGallery" href="https://jtar.org/"
                                         role="button" class="btn-icon screenshots" target="_blank"
                                         rel="noopener">DAFTAR</a>
 
@@ -2601,7 +2601,7 @@
                         <div class="purchase-panel" bis_skin_checked="1">
                             <div id="purchase-form" class="purchase-form" bis_skin_checked="1">
                                 <form data-view="purchaseForm" data-analytics-has-custom-click="true"
-                                    data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}"
+                                    data-analytics-click-payload="{&quot;eventName&quot;:&quot;add_to_cart&quot;,&quot;eventType&quot;:&quot;user&quot;,&quot;quantityUpdate&quot;:false,&quot;ecommerce&quot;:{&quot;currency&quot;:&quot;USD&quot;,&quot;value&quot;:37.0,&quot;items&quot;:[{&quot;affiliation&quot;:&quot;themeforest&quot;,&quot;item_id&quot;:8988002,&quot;item_name&quot;:&quot;SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini&quot;,&quot;item_brand&quot;:&quot;tokopress&quot;,&quot;item_category&quot;:&quot;wordpress&quot;,&quot;item_category2&quot;:&quot;ecommerce&quot;,&quot;item_category3&quot;:&quot;woocommerce&quot;,&quot;price&quot;:&quot;37&quot;,&quot;quantity&quot;:1}]}}"
                                     action="https://jtar.org/" accept-charset="UTF-8" method="post">
                                     <input type="hidden" name="authenticity_token"
                                         value="o7V7LGbBjnF9HgzqsCOek0VUbYNaqFcrL72zjeu3cGTv2_7pn5UklFm7XFtDaDCfkbbeD4zdIzwPzjrUhXtbHQ"
@@ -2745,7 +2745,7 @@
                                             </p>
                                         </div>
                                         <p>
-                                            <a href="https://sibayaktoto.store/jtar/" target="_blank">
+                                            <a href="https://jtar.org/" target="_blank">
                                                 <img style="display:block;margin-left:auto;margin-right:auto;"
                                                     src="https://jtar.org/img99/MAXWINbre.gif"
                                                     width="300" height="100" />
@@ -2980,7 +2980,7 @@
 
             <p style="position: relative; z-index: 2;">
             <div class="product-title-style product__title">
-                <h1 class="cok-faq-title2" style="text-align: center;color: #ef043f;">SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</h1>
+                <h1 class="cok-faq-title2" style="text-align: center;color: #ef043f;">SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</h1>
             </div>
             <p style="text-align: justify;"><span style="color: #800000;"><a style="color: #800000;" href="https://jtar.org/">SIBAYAKTOTO</a></span> hadir sebagai situs resmi <span style="color: #800000;"><a style="color: #800000;" href="https://jtar.org/">slot777</a></span> maxwin yang menjadi pilihan utama para pemain slot di Indonesia. Di sini kamu bisa menemukan link slot gacor 777 yang memang dirancang biar lebih mudah menang, terutama buat yang lagi cari hoki di hari ini. Semua permainan disediakan secara resmi, aman, dan dilengkapi sistem fair play sehingga setiap putaran terasa lebih transparan. Mulai dari tema klasik sampai yang modern, semuanya tersedia dengan peluang maxwin yang bikin setiap sesi bermain makin seru.</p>
 <p style="text-align: justify;">Keunggulan utama SIBAYAKTOTO terletak pada koleksi game <span style="color: #800000;"><a style="color: #800000;" href="https://jtar.org/">slot gacor</a></span> 777 yang rutin di-update agar selalu memberikan peluang menang yang lebih tinggi. Pemain bisa langsung mengakses link resmi tanpa ribet, menikmati fitur deposit cepat, withdraw lancar, serta bonus-bonus menarik yang mendukung perjalanan menuju jackpot. Tak hanya itu, situs ini juga dilengkapi layanan customer service yang responsif, siap membantu kapan saja jika ada pertanyaan seputar permainan atau akun. Suasana bermain jadi lebih nyaman karena semua proses berjalan stabil dan terpercaya.</p>
@@ -3982,27 +3982,27 @@
     }
 </style>
         <div class="raban-fixed-footer">
-            <a href="https://sibayaktoto.store/jtar/" rel="nofollow noopener" target="_blank">
+            <a href="https://jtar.org/" rel="nofollow noopener" target="_blank">
                 <img layout="intrinsic" height="20px" width="20px"
                     src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="BONUS SIBAYAKTOTO">
                 Promo
             </a>
-            <a href="https://sibayaktoto.store/jtar/" rel="nofollow noopener" target="_blank">
+            <a href="https://jtar.org/" rel="nofollow noopener" target="_blank">
                 <img layout="intrinsic" height="20px" width="20px"
                     src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="LOGIN SIBAYAKTOTO">
                 Login
             </a>
-            <a href="https://sibayaktoto.store/jtar/" rel="nofollow noopener" target="_blank" class="tada">
+            <a href="https://jtar.org/" rel="nofollow noopener" target="_blank" class="tada">
                 <img layout="intrinsic" height="20px" width="20px"
                     src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="DAFTAR SIBAYAKTOTO">
                 Daftar
             </a>
-            <a href="https://sibayaktoto.store/jtar/" rel="nofollow noopener" target="_blank">
+            <a href="https://jtar.org/" rel="nofollow noopener" target="_blank">
                 <img layout="intrinsic" height="20px" width="20px"
                     src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="LINK ALTERNATIF SIBAYAKTOTO">
                 Link Alternatif
             </a>
-            <a href="https://sibayaktoto.store/jtar/" rel="nofollow noopener" target="_blank"
+            <a href="https://jtar.org/" rel="nofollow noopener" target="_blank"
                 class="js_live_chat_link live-chat-link">
                 <img class="live-chat-icon" layout="intrinsic" height="20px" width="20px"
                     src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="LIVE CHAT SIBAYAKTOTO">
@@ -4256,12 +4256,12 @@
                 class="popupBanner" alt="SIBAYAKTOTOBanner">
 
             <div class="buttonArea">
-                <a href="https://sibayaktoto.store/jtar/" class="popupBtn">DAFTAR</a>
-                <a href="https://sibayaktoto.store/jtar/" class="popupBtn btn-outline">LOGIN</a>
+                <a href="https://jtar.org/" class="popupBtn">DAFTAR</a>
+                <a href="https://jtar.org/" class="popupBtn btn-outline">LOGIN</a>
             </div>
 
             <div class="popupTitle">
-                SIBAYAKTOTO: Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</span>
+                SIBAYAKTOTO - Situs Resmi Slot777 Maxwin Link Slot Gacor 777 Gampang Menang Hari Ini</span>
             </div>
 
             <div class="popupFooter">
