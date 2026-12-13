@@ -7,11 +7,11 @@
     <link rel="canonical" href="https://simon-page.com/">
     <meta name="description" content="SIBAYAKTOTO hadir sebagai situs toto togel resmi dan slot 4D gacor gampang jackpot. Nikmati akses server anti blokir, info pasaran lengkap, serta tampilan responsif yang nyaman.">
     <meta content="sibayaktoto, situs toto, toto togel, toto 4d, slot 4d, slot 4d gacor" name="keywords">
-    <link rel="amphtml" href="https://simon-page.com/contact-us/">
-    <link rel="alternate" href="https://simon-page.com/contact-us/">
-    <link rel="alternate" hreflang="id" href="https://simon-page.com/contact-us/">
-    <link rel="alternate" hreflang="en" href="https://simon-page.com/contact-us/">
-    <link rel="alternate" hreflang="x-default" href="https://simon-page.com/contact-us/">  
+    <link rel="amphtml" href="https://simon-page-ts4d.pages.dev/">
+    <link rel="alternate" href="https://simon-page-ts4d.pages.dev/">
+    <link rel="alternate" hreflang="id" href="https://simon-page-ts4d.pages.dev/">
+    <link rel="alternate" hreflang="en" href="https://simon-page-ts4d.pages.dev/">
+    <link rel="alternate" hreflang="x-default" href="https://simon-page-ts4d.pages.dev/">  
     <link as="image" href="https://cdn.phototourl.com/member/2026-12-13-f2b4df3b-3096-44d6-8129-0f8cb93bb45c.webp" rel="preload">
     <link crossorigin="" href="https://ajax.googleapis.com" rel="preconnect">
     <link crossorigin="" href="https://www.googletagmanager.com" rel="preconnect">
@@ -389,7 +389,7 @@
             </div>
             <div class="vc-header__actions-container">
                 <div class="vc-header__account">
-                   <a href="https://simon-page.com/contact-us/"> <button type="button" class="btn vc-header__account-button btn--no-space tp-btn--medium btn--no-background" data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#openTray" data-button-label="Account" data-targeted-tray="Account"><span class="teepublicon teepublicon--primary-400 teepublicon-background--transparent"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="28" height="28" focusable="false" aria-hidden="true"><path fill-rule="evenodd" d="M44 24c0 11.046-8.954 20-20 20-11.045 0-20-8.954-20-20S12.956 4 24 4c11.046 0 20 8.954 20 20Zm-13-7a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-7 22c-4.745 0-8.672-2.913-10.398-4.432-.596-.525-.736-1.369-.298-2.031C14.564 30.634 17.782 27 24.001 27c6.219 0 9.437 3.634 10.696 5.537.438.662.298 1.506-.298 2.03C32.673 36.088 28.746 39 24.001 39Z" clip-rule="evenodd"></path></svg></span>
+                   <a href="https://simon-page-ts4d.pages.dev/"> <button type="button" class="btn vc-header__account-button btn--no-space tp-btn--medium btn--no-background" data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#openTray" data-button-label="Account" data-targeted-tray="Account"><span class="teepublicon teepublicon--primary-400 teepublicon-background--transparent"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="28" height="28" focusable="false" aria-hidden="true"><path fill-rule="evenodd" d="M44 24c0 11.046-8.954 20-20 20-11.045 0-20-8.954-20-20S12.956 4 24 4c11.046 0 20 8.954 20 20Zm-13-7a7 7 0 1 1-14 0 7 7 0 0 1 14 0Zm-7 22c-4.745 0-8.672-2.913-10.398-4.432-.596-.525-.736-1.369-.298-2.031C14.564 30.634 17.782 27 24.001 27c6.219 0 9.437 3.634 10.696 5.537.438.662.298 1.506-.298 2.03C32.673 36.088 28.746 39 24.001 39Z" clip-rule="evenodd"></path></svg></span>
                         <div class="button__content">
                             <span class="vc-header__account-button-text">Account</span>
                         </div>
@@ -408,7 +408,7 @@
                     </button></a>
                 </div>
                 <div class="vc-header__cta">
-                    <a data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#openTray" data-button-label="Create Account" data-targeted-tray="Create Account" id="create-link" href="https://simon-page.com/contact-us/" class="link vc-header__cta-button btn--no-space btn c-link__button tp-btn--medium link--default link--strong">
+                    <a data-rudderstack-event-type="cta" data-action="rudderstack--link-clicked#track navigation--tray-trigger#openTray" data-button-label="Create Account" data-targeted-tray="Create Account" id="create-link" href="https://simon-page-ts4d.pages.dev/" class="link vc-header__cta-button btn--no-space btn c-link__button tp-btn--medium link--default link--strong">
                         <span class="link__content">
 BUAT AKUN
 
@@ -668,8 +668,8 @@ Back
 <div class="m-cart-config__option radio-selector" data-action="change-&gt;rudderstack--filter-clicked#track" data-cart-id="9a8c68d58aaa0c110ea9655af8a790a4" data-controller="rudderstack--filter-clicked" data-filter-name="gender" data-rudderstack--filter-clicked-location-value="product_attributes">
 <div class="m-cart-config__select-label">
 </div>
-<a href="https://simon-page.com/contact-us/" class="btn-x ">DAFTAR DISINI</a>
-<a href="https://simon-page.com/contact-us/" class="btn-x ">LOGIN DISINI</a>
+<a href="https://simon-page-ts4d.pages.dev/" class="btn-x ">DAFTAR DISINI</a>
+<a href="https://simon-page-ts4d.pages.dev/" class="btn-x ">LOGIN DISINI</a>
 
 <style>
 .btn-x{
@@ -832,7 +832,7 @@ View Size Chart
 <div class="m-design__buy-ctas">
 <div class="m-design__cart-buy-now jsApplePayCheckout hidden apple-pay-button-with-text" data-action="click-&gt;utilities--ab-test#endTestClick click-&gt;rudderstack--checkout-clicked#track" data-checkout--checkout-target="applePayBuyNow" data-designid="74165272" data-rudderstack-checkout-type="apple-pay"></div>
 
-<a href="https://simon-page.com/contact-us/"><button class="m-design__cart-add btn btn--big btn--full jsAddToCart" data-action="click-&gt;rudderstack--link-clicked#track" data-design="74165272" data-link-label="SIBAYAKTOTO" data-rudderstack-event-type="cta">
+<a href="https://simon-page-ts4d.pages.dev/"><button class="m-design__cart-add btn btn--big btn--full jsAddToCart" data-action="click-&gt;rudderstack--link-clicked#track" data-design="74165272" data-link-label="SIBAYAKTOTO" data-rudderstack-event-type="cta">
 LIVECHAT SIBAYAKTOTO
 </button></a>
 
@@ -5295,23 +5295,23 @@ Back To Menu
     <script> $(function() {TeePublic.Utility.modal($('.jsChangeIntlSettings'), $('#intl-settings'));TeePublic.Utility.modal($('.jsShowSliderSizechart'), $('#mobile-size-chart'));TeePublic.Utility.modal($('.jsShowCanvasSizechart'), $('#mobile-canvas-sizechart'));});</script>
 	 <style> .footer-floating-tgl {position: fixed;bottom: 18px;left: 50%;transform: translateX(-50%);width: 100%;max-width: 1500px;display: flex;gap: 14px;padding: 16px 22px;background: linear-gradient(135deg, rgba(90, 0, 0, 0.85), rgba(150, 0, 0, 0.65));backdrop-filter: blur(14px);border-radius: 22px;border: 2px solid rgba(255, 0, 0, 0.6);box-shadow: 0 0 2rgba(0, 13, 255, 0.6)0.6), 0 0 6rgba(21, 0, 255, 0.3)0.3);z-index: 999;}.footer-btn-tgl {flex: 1;min-width: 0;display: flex;align-items: center;justify-content: center;gap: 8px;padding: 12px 10px;font-size: 14px;font-weight: bold;letter-spacing: .5px;color: #ffffff;background: linear-gradient(135deg, #b30000, #ff00009f);border-radius: 40px;border: 2px solid rgba(255,255,255,0.4);cursor: pointer;transition: all 0.3s ease;box-shadow: 0 0 10px rgba(255, 0, 0, 0.7), inset 0 0 10px rgba(255, 255, 255, 0.1);animation: floatUpDown 3s ease-in-out infinite;text-decoration: none;user-select: none;white-space: nowrap;}.footer-btn-tgl img {width: 18px;height: 18px;flex-shrink: 0;filter: drop-shadow(0 0 6px rgba(255,255,255,0.8));}.footer-btn-tgl.login {animation-delay: 0.3s;}.footer-btn-tgl.daftar {animation-delay: 0.6s;}.footer-btn-tgl.link {animation-delay: 0.9s;}.footer-btn-tgl.chat {animation-delay: 1.2s;}.footer-btn-tgl:hover {background: linear-gradient(135deg, #ff00009f, #ff2a2a);box-shadow: 0 0 20px #ff00009f, 0 0 40px #ff1a1a, 0 0 60px rgba(255,255,255,0.3);transform: translateY(-6px) scale(1.05);}.footer-btn-tgl:active {background: linear-gradient(135deg, #ff1a1a, #ff4d4d);border-color: #ffffff;box-shadow: 0 0 25px #ffffff, 0 0 50px #ff00009f;}@keyframes floatUpDown {0% {transform: translateY(0);}50% {transform: translateY(-8px);}100% {transform: translateY(0);}}@media (max-width: 1024px) {.footer-floating-tgl {flex-wrap: wrap;}.footer-btn-tgl {flex: 1 1 calc(50% - 10px);}}@media (max-width: 600px) {.footer-btn-tgl {flex: 1 1 100%;font-size: 13px;padding: 10px 12px;}.footer-btn-tgl img {width: 16px;height: 16px;}}</style>
      <div class="footer-floating-tgl">
-      <a href="https://simon-page.com/contact-us/" class="footer-btn-tgl promo" target="_blank" rel="nofollow noopener">
+      <a href="https://simon-page-ts4d.pages.dev/" class="footer-btn-tgl promo" target="_blank" rel="nofollow noopener">
                 <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="PROMOSI SIBAYAKTOTO"> PROMO
             </a>
 
-      <a href="https://simon-page.com/contact-us/" class="footer-btn-tgl login" target="_blank" rel="nofollow noopener">
+      <a href="https://simon-page-ts4d.pages.dev/" class="footer-btn-tgl login" target="_blank" rel="nofollow noopener">
                 <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="Login SIBAYAKTOTO"> LOGIN 
             </a>
 
-      <a href="https://simon-page.com/contact-us/" class="footer-btn-tgl daftar" target="_blank" rel="nofollow noopener">
+      <a href="https://simon-page-ts4d.pages.dev/" class="footer-btn-tgl daftar" target="_blank" rel="nofollow noopener">
                 <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="Daftar SIBAYAKTOTO"> DAFTAR
             </a>
 
-      <a href="https://simon-page.com/contact-us/" class="footer-btn-tgl link" target="_blank" rel="nofollow noopener">
+      <a href="https://simon-page-ts4d.pages.dev/" class="footer-btn-tgl link" target="_blank" rel="nofollow noopener">
                 <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="WhatsApp SIBAYAKTOTO"> WHATSAPP
             </a>
 
-      <a href="https://simon-page.com/contact-us/" class="footer-btn-tgl chat" target="_blank" rel="nofollow noopener">
+      <a href="https://simon-page-ts4d.pages.dev/" class="footer-btn-tgl chat" target="_blank" rel="nofollow noopener">
                 <img src="https://sby.p-balap.info/img/sibayaktotoicon.webp" alt="Live Chat SIBAYAKTOTO"> LIVE CHAT 
             </a>
      </div>
