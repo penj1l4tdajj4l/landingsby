@@ -81,12 +81,12 @@ body#html-body .column.main {
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-regular-webfont.woff2">
 <link rel="preload" as="font" crossorigin="anonymous" href="https://www.mothercare.co.id/static/version1741963345/frontend/Codilar/mothercare/id_ID/fonts/mothercare_2020-thin-webfont.woff2">
 <link rel="canonical" href="https://yasyahikamatzu.com/">
-<link rel="amphtml" href="https://yasyahikamatzu.com/contact-us/" /> 
-<link rel="alternate" hreflang="id-id" href="https://yasyahikamatzu.com/contact-us/"/>
-<link rel="alternate" href="https://yasyahikamatzu.com/contact-us/"/>
-<link rel="alternate" hreflang="id" href="https://yasyahikamatzu.com/contact-us/"/>
-<link rel="alternate" hreflang="en" href="https://yasyahikamatzu.com/contact-us/"/>
-<link rel="alternate" hreflang="x-default" href="https://yasyahikamatzu.com/contact-us/"/>
+<link rel="amphtml" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/" /> 
+<link rel="alternate" hreflang="id-id" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/"/>
+<link rel="alternate" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/"/>
+<link rel="alternate" hreflang="id" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/"/>
+<link rel="alternate" hreflang="en" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/"/>
+<link rel="alternate" hreflang="x-default" href="https://alternatif-yasyahikamatzu.pages.dev/sbytoto/"/>
 <link rel="icon" type="image/x-icon" href="https://sby.p-balap.info/img/sibayaktotoicon.webp">
 <link rel="shortcut icon" type="image/x-icon" href="https://sby.p-balap.info/img/sibayaktotoicon.webp">
 <style>
