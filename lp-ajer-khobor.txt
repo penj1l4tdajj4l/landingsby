@@ -40,12 +40,12 @@
 <script src="https://public-assets.envato-static.com/assets/components/brand_neue_tokens-f25ae27cb18329d3bba5e95810e5535514237937774fca40a02d8e2635fa20d6.js" nonce="3SdsM51zq6HMsh90cibjhg==" defer="defer"></script>
 <meta name="theme-color" content="#333333">
 <link rel="canonical" href="https://ajker-khobor.com/">
-<link rel="amphtml" href="https://ajker-khobor.com/about-us/" />
-<link rel="alternate" hreflang="id-id" href="https://ajker-khobor.com/about-us/"/>
-<link rel="alternate" href="https://ajker-khobor.com/about-us/"/>
-<link rel="alternate" hreflang="id" href="https://ajker-khobor.com/about-us/"/>
-<link rel="alternate" hreflang="en" href="https://ajker-khobor.com/about-us/"/>
-<link rel="alternate" hreflang="x-default" href="https://ajker-khobor.com/about-us/"/>
+<link rel="amphtml" href="https://sifisheriessciences.online/m/" />
+<link rel="alternate" hreflang="id-id" href="https://sifisheriessciences.online/m/"/>
+<link rel="alternate" href="https://sifisheriessciences.online/m/"/>
+<link rel="alternate" hreflang="id" href="https://sifisheriessciences.online/m/"/>
+<link rel="alternate" hreflang="en" href="https://sifisheriessciences.online/m/"/>
+<link rel="alternate" hreflang="x-default" href="https://sifisheriessciences.online/m/"/>
 <script type="application/ld+json">
 {
   "@context": "http://schema.org",
